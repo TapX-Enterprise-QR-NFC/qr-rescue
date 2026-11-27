@@ -11,6 +11,12 @@ Original QR Rescue work is credited to TapX.pk. Forks and pull requests are welc
 
 QR Rescue uses deterministic image treatments and mathematical constraints. It does not ask a language model to guess a destination or paint missing squares.
 
+
+## Recovery demonstration and screenshots
+
+[View four captioned evidence screenshots](docs/evidence/README.md) from the synthetic torn-QR demonstration. This example preserves 775 readable data bits, solves 25 missing data bits and restores 81 structural modules. It is a documented demonstration, not a customer case study or an overall recovery-rate benchmark.
+
+![Synthetic damaged input and reconstructed QR output, with the recovered public TapX destination.](docs/evidence/01-damaged-qr-success.png)
 ## Run the demo
 
 Requires Node 20 or later. A pnpm lockfile is included; use `pnpm install --frozen-lockfile` for the tested dependency resolution, or use npm as below.
@@ -64,3 +70,4 @@ if (result.kind === 'recovered') {
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Useful work includes real-photo benchmarks, decoder diversity, improved sampling and multiple-photo evidence fusion. Submit only synthetic or explicitly consented data; remove Wi-Fi passwords, private contacts, authentication tokens and payment data. This directory is designed to be copied into its own repository; do not publish the parent TapX application.
 
 MIT covers this code. Upstream dependency licenses remain applicable. MIT does not require end users to advertise TapX or credit recovered customer artwork; source distributions must retain the required copyright/license notices. TapX names and trademarks are not an endorsement of forks. No public-code license changes ownership of the content inside a QR.
+
