@@ -1,0 +1,17 @@
+{
+  "name": "@tapx/qr-rescue",
+  "version": "0.1.0",
+  "description": "Local QR recovery using known module evidence and Reed–Solomon parity constraints",
+  "type": "module",
+  "license": "MIT",
+  "author": "TapX.pk",
+  "homepage": "https://tapx.pk/resources/free-tools/qr-repair",
+  "repository": { "type": "git", "url": "https://github.com/TapX-Enterprise-QR-NFC/qr-rescue.git" },
+  "bugs": { "url": "https://github.com/TapX-Enterprise-QR-NFC/qr-rescue/issues" },
+  "exports": "./src/repair.mjs",
+  "files": ["src", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "scripts": { "test": "node --test test/repair.test.mjs", "dev": "next dev --hostname 127.0.0.1 --port 3143", "build": "next build", "start": "next start --hostname 127.0.0.1 --port 3143" },
+  "dependencies": { "qrcode": "1.5.4", "jsqr": "1.4.0", "next": "15.5.27", "react": "19.1.0", "react-dom": "19.1.0" },
+  "devDependencies": { "typescript": "^5", "@types/react": "^19", "@types/react-dom": "^19", "@types/node": "^22" },
+  "engines": { "node": ">=20" }
+}
